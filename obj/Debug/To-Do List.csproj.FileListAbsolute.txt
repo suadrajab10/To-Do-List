@@ -1,0 +1,10 @@
+C:\Users\s\source\repos\To-Do List\bin\Debug\To-Do List.exe.config
+C:\Users\s\source\repos\To-Do List\bin\Debug\To-Do List.exe
+C:\Users\s\source\repos\To-Do List\bin\Debug\To-Do List.pdb
+C:\Users\s\source\repos\To-Do List\obj\Debug\To-Do List.csproj.AssemblyReference.cache
+C:\Users\s\source\repos\To-Do List\obj\Debug\To_Do_List.Form1.resources
+C:\Users\s\source\repos\To-Do List\obj\Debug\To_Do_List.Properties.Resources.resources
+C:\Users\s\source\repos\To-Do List\obj\Debug\To-Do List.csproj.GenerateResource.cache
+C:\Users\s\source\repos\To-Do List\obj\Debug\To-Do List.csproj.CoreCompileInputs.cache
+C:\Users\s\source\repos\To-Do List\obj\Debug\To-Do List.exe
+C:\Users\s\source\repos\To-Do List\obj\Debug\To-Do List.pdb
